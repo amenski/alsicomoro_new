@@ -22,6 +22,8 @@ const blog = defineCollection({
     imageAlt: z.string().optional(),
     // File name (without .md) of the same post in the other language, if any.
     translation: z.string().optional(),
+    // File names (without .md) of related posts in the same language; shown under the post.
+    related: z.array(z.string()).optional(),
     draft: z.boolean().default(false),
   }),
 });

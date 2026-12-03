@@ -11,7 +11,7 @@ interface Props {
 }
 
 const { post } = Astro.props;
-const { title, description, date, updatedDate, image, imageAlt, translation } = post.data;
+const { title, description, date, updatedDate, image, imageAlt, translation, related } = post.data;
 const lang = postLang(post);
 const other: Lang = lang === 'it' ? 'en' : 'it';
 const t = ui[lang];
@@ -32,6 +32,12 @@ const alternates = twinPath
       { hreflang: 'x-default', href: lang === 'it' ? url : `${site.url}${twinPath}` },
     ]
   : [{ hreflang: lang, href: url }];
+
+// Unpublished or misspelled slugs are dropped, so a stale entry never makes a dead link.
+const published = await getPosts(lang);
+const relatedPosts = (related ?? [])
+  .map((slug) => published.find((p) => postSlug(p) === slug))
+  .filter((p): p is Post => p !== undefined);
 
 const ogImage = image ?? '/images/background.jpg';
 
@@ -90,6 +96,17 @@ const { Content } = await render(post);
     <div class="post-body">
       <Content />
     </div>
+
+    {relatedPosts.length > 0 && (
+      <nav class="post-related" aria-labelledby="post-related-title">
+        <h2 id="post-related-title">{t.blog.related}</h2>
+        <ul>
+          {relatedPosts.map((p) => (
+            <li><a href={postPath(lang, postSlug(p))}>{p.data.title}</a></li>
+          ))}
+        </ul>
+      </nav>
+    )}
 
     <footer class="post-cta">
       <h2>{t.blog.ctaHeading}</h2>

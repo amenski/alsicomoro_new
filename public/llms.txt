@@ -9,11 +9,13 @@
 - [Chi Siamo](https://alsicomoro.com/chi-siamo.html): Family story — run by Zaid and Giulia
 - [Contatti](https://alsicomoro.com/contatti.html): Contact, reservations, location, hours
 - [Galleria](https://alsicomoro.com/galleria.html): Photo gallery (placeholder, noindex)
+- [Blog](https://alsicomoro.com/blog.html): Articles on Eritrean and Ethiopian food, how to order, and where to eat in Milan
 ## English (EN)
 - [Home (EN)](https://alsicomoro.com/en/): Full landing page in English
 - [Menu (EN)](https://alsicomoro.com/en/menu.html): Complete menu in English
 - [Chi Siamo (EN)](https://alsicomoro.com/en/chi-siamo.html): About page in English
 - [Contatti (EN)](https://alsicomoro.com/en/contatti.html): Contact page in English
+- [Blog (EN)](https://alsicomoro.com/en/blog.html): Articles in English
 
 ## Details
 
@@ -21,7 +23,7 @@
 
 **Address:** Via Panfilo Castaldi 19, 20124 Milano — near M1 Porta Venezia metro.
 
-**Features:** Bilingual IT/EN menu and service, vegetarian and vegan options, traditional coffee ceremony, TheFork reservations available.
+**Features:** Bilingual IT/EN menu and service, vegetarian and vegan options, traditional coffee ceremony on request, private events, TheFork reservations available.
 
 ## Contact
 

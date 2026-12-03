@@ -1,13 +1,14 @@
 ---
 title: "Qual è il piatto tipico dell'Eritrea? La risposta è lo zighinì"
-description: "Chi cerca un solo nome da ricordare, insomma, non deve andare lontano: è lo zighinì, nella sua versione di carne, di pesce o vegetariana."
+description: "Il piatto tipico dell'Eritrea è lo zighinì: spezzatino speziato al berberè servito sull'injera. Cos'è, come si mangia, le varianti e dove assaggiarlo a Milano."
 date: 2026-11-20
+updatedDate: 2026-12-03
 slug: "qual-e-il-piatto-tipico-dell-eritrea"
 keyword: "qual è il piatto tipico dell'eritrea?"
 related:
   - "ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta"
+  - "la-cucina-eritrea-e-come-quella-etiope"
   - "ristorante-africano-vicino-a-me"
-  - "ristorante-eritreo-milano-where-to-eat-eritrean-food-and-how-to-order-it"
 content_hash: "f6bb509d04a62f03773e1b86eab6af67f6333c4e9365ddfcfcfb79ae4904c3cd"
 ai_assisted: true
 ---
@@ -48,9 +49,9 @@ Lo zighinì non è una ricetta unica. [La definizione più diffusa parla di uno 
 Dove mangiarlo a Milano
 -----------------------
 
-Per chi vuole assaggiare lo zighinì senza cucinarlo, Al Sicomoro si trova in Via Panfilo Castaldi 19, a Milano, ed è lo stesso indirizzo in cui il ristorante era precedentemente conosciuto come Injera. La sala è piccola, quindi la prenotazione è consigliata; si prenota tramite TheFork, telefono o WhatsApp. Il servizio copre pranzo e cena da martedì a domenica, con orari 12:00-15:00 e 18:30-23:00, e lunedì chiuso. Su richiesta è disponibile anche la cerimonia del caffè etiope, e la sala può ospitare eventi privati.
+Per chi vuole assaggiare lo zighinì senza cucinarlo, Al Sicomoro si trova in Via Panfilo Castaldi 19, a Milano. Lo serve nella versione di carne e in quella vegetariana. La sala è piccola, quindi la prenotazione è consigliata; si prenota tramite TheFork, telefono o WhatsApp (i recapiti sono nella pagina [contatti](/contatti.html)). Il servizio copre pranzo e cena da martedì a domenica, con orari 12:00-15:00 e 18:30-23:00, e lunedì chiuso. Su richiesta è disponibile anche la cerimonia del caffè etiope, e la sala può ospitare eventi privati.
 
-I piatti sono venduti singolarmente, non in formula fissa. Alcuni esempi dal menu: Zighinì di carne €17, Zighinì vegetariano €16, Kitfo €18, Fir Fir vegetariano €15, Sambusa di carne €3, Sambusa di verdura €1,50, Categna €3.
+I piatti sono venduti singolarmente, non in formula fissa: lo Zighinì di carne costa €17 e lo Zighinì vegetariano €16, il resto è nel [menu](/menu.html). Per capire come ordinare per un tavolo, c'è la [guida ai ristoranti etiopi ed eritrei a Milano](/blog/ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta.html).
 
 Due limiti da conoscere prima di organizzarsi: il ristorante non fa consegna a domicilio, non fa asporto e non accetta ordini online. Chi vuole lo zighinì deve quindi mettersi a tavola.
 
@@ -59,4 +60,4 @@ In sintesi, per chi ha fretta
 
 Piatto tipico: zighinì. Ingredienti chiave: carne (o pesce, o verdure), berberè, injera. Come si mangia: con le mani, da un piatto condiviso al centro del tavolo. Se lo zighinì è il motivo per cui si cerca un ristorante eritreo a Milano, la sala di Via Panfilo Castaldi è una delle poche dove injera e berberè sono fatti in casa.
 
-*This article was written with AI assistance and reviewed by a human before publication.*
+*Questo articolo è stato scritto con l'aiuto dell'intelligenza artificiale e rivisto da una persona prima della pubblicazione.*

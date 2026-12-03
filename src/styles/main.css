@@ -1271,6 +1271,10 @@ h3{font-size:clamp(20px, 2.2vw, 28px)}
   font-family:var(--serif); font-size:clamp(20px, 2.2vw, 24px); line-height:1.4; color:var(--ink);
 }
 
+.post-related{max-width:720px; margin:56px auto 0}
+.post-related h2{font-size:clamp(22px, 2.6vw, 28px); margin-bottom:14px}
+.post-related ul{display:grid; gap:10px}
+.post-related a{color:var(--terracotta); text-decoration:underline; text-underline-offset:3px; font-size:17px}
 .post-cta{max-width:720px; margin:72px auto 0; padding-top:48px; border-top:1px solid var(--line)}
 .post-cta h2{font-size:clamp(26px, 3.4vw, 36px); margin-bottom:10px}
 .post-cta p{color:var(--charcoal-soft); margin-bottom:24px}

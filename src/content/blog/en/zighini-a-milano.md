@@ -2,17 +2,17 @@
 title: "Zighinì a Milano: What It Is and How to Order It"
 description: "What zighinì is, how it arrives on injera, how to order it for two, and what the meat and vegetarian versions cost at Al Sicomoro in Porta Venezia."
 date: 2026-11-18
+updatedDate: 2026-12-03
 slug: "zighini-a-milano"
 keyword: "zighini milano"
 related:
   - "ristorante-eritreo-milano-where-to-eat-eritrean-food-and-how-to-order-it"
-  - "how-to-find-an-african-restaurant-near-you-and-check-it-before-you-book"
-  - "ristorante-africano-vicino-a-me"
+  - "is-eritrean-food-like-ethiopian"
 content_hash: "756e9acbf27189bed5bc5c7782b9d430a810c437186fdffc4ca8bbf9d188e56b"
 ai_assisted: true
 ---
 
-Zighinì is the stew most people order on their first Eritrean dinner. It is slow-cooked meat, or a spread of pulses and vegetables in the vegetarian version, built on a berberè base and served on top of injera, the sour fermented flatbread that doubles as plate and cutlery. In Milan most Eritrean and Ethiopian kitchens sit in and around Porta Venezia, so a search for zighini milano usually leads to the same few streets. This is what the dish is, how it is served, and how to order it without guessing.
+Zighinì is the stew most people order on their first Eritrean dinner. It is slow-cooked meat, or a spread of pulses and vegetables in the vegetarian version, built on a berberè base and served on top of injera, the sour fermented flatbread that doubles as plate and cutlery. In Milan, Al Sicomoro serves it in Porta Venezia. This is what the dish is, how it is served, and how to order it without guessing.
 
 What makes a good zighinì
 -------------------------
@@ -57,6 +57,6 @@ Where to eat it at Al Sicomoro
 
 Al Sicomoro is at Via Panfilo Castaldi 19 in Porta Venezia. It serves lunch and dinner Tuesday to Sunday, 12:00–15:00 and 18:30–23:00, and is closed on Monday. The dining room is small, so book ahead by phone, on WhatsApp or through TheFork, especially for Friday and Saturday evenings; the details are on the [contact page](/en/contatti.html). There is no delivery, no takeaway and no online ordering, so zighinì here is a meal at the table.
 
-For the other Eritrean addresses in the city and how they compare, see our guide to [Eritrean restaurants in Milan](/en/blog/ristorante-eritreo-milano-where-to-eat-eritrean-food-and-how-to-order-it.html).
+For the other Eritrean addresses in the city and how they compare, see our guide to [Eritrean restaurants in Milan](/en/blog/ristorante-eritreo-milano-where-to-eat-eritrean-food-and-how-to-order-it.html), or read [is Eritrean food like Ethiopian?](/en/blog/is-eritrean-food-like-ethiopian.html) for how the two cuisines compare.
 
 *This article was written with AI assistance and reviewed by a human before publication.*
