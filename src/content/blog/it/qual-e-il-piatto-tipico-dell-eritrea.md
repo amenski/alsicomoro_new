@@ -9,6 +9,7 @@ related:
   - "ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta"
   - "la-cucina-eritrea-e-come-quella-etiope"
   - "ristorante-africano-vicino-a-me"
+  - "ristorante-eritreo-porta-venezia-prenotare-e-ordinare-per-due"
 content_hash: "f6bb509d04a62f03773e1b86eab6af67f6333c4e9365ddfcfcfb79ae4904c3cd"
 ai_assisted: true
 ---
@@ -51,7 +52,7 @@ Dove mangiarlo a Milano
 
 Per chi vuole assaggiare lo zighinì senza cucinarlo, Al Sicomoro si trova in Via Panfilo Castaldi 19, a Milano. Lo serve nella versione di carne e in quella vegetariana. La sala è piccola, quindi la prenotazione è consigliata; si prenota tramite TheFork, telefono o WhatsApp (i recapiti sono nella pagina [contatti](/contatti.html)). Il servizio copre pranzo e cena da martedì a domenica, con orari 12:00-15:00 e 18:30-23:00, e lunedì chiuso. Su richiesta è disponibile anche la cerimonia del caffè etiope, e la sala può ospitare eventi privati.
 
-I piatti sono venduti singolarmente, non in formula fissa: lo Zighinì di carne costa €17 e lo Zighinì vegetariano €16, il resto è nel [menu](/menu.html). Per capire come ordinare per un tavolo, c'è la [guida ai ristoranti etiopi ed eritrei a Milano](/blog/ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta.html).
+I piatti sono venduti singolarmente, non in formula fissa: lo Zighinì di carne costa €17 e lo Zighinì vegetariano €16, il resto è nel [menu](/menu.html). Se siete in due, [qui](/blog/ristorante-eritreo-porta-venezia-prenotare-e-ordinare-per-due.html) trovate tre ordini di esempio con il conto. Per capire come ordinare per un tavolo, c'è la [guida ai ristoranti etiopi ed eritrei a Milano](/blog/ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta.html).
 
 Due limiti da conoscere prima di organizzarsi: il ristorante non fa consegna a domicilio, non fa asporto e non accetta ordini online. Chi vuole lo zighinì deve quindi mettersi a tavola.
 

@@ -9,6 +9,7 @@ related:
   - "zighini-a-milano"
   - "how-to-find-an-african-restaurant-near-you-and-check-it-before-you-book"
   - "is-eritrean-food-like-ethiopian"
+  - "eritrean-restaurant-porta-venezia-how-to-book-and-order-for-two"
 content_hash: "0cd04f5bba326a80e06dae52d6a24bee5008db853bb47d5db5a686aacf6e26e6"
 ai_assisted: true
 ---
@@ -56,7 +57,7 @@ Because portions are shared, the sensible approach for two people is two mains p
 Hours, booking and practical limits
 -----------------------------------
 
-Al Sicomoro serves lunch and dinner Tuesday to Sunday, 12:00-15:00 and 18:30-23:00, with Monday closed. The dining room is at Via Panfilo Castaldi 19, 20124 Milano, in the heart of Porta Venezia. Reservations are taken via TheFork, phone and WhatsApp; the details are on the [contact page](/en/contatti.html).
+Al Sicomoro serves lunch and dinner Tuesday to Sunday, 12:00-15:00 and 18:30-23:00, with Monday closed. The dining room is at Via Panfilo Castaldi 19, 20124 Milano, in the heart of Porta Venezia. Reservations are taken via TheFork, phone and WhatsApp; the details are on the [contact page](/en/contatti.html). For a step-by-step booking and a priced dinner for two, see [how to book and order for two in Porta Venezia](/en/blog/eritrean-restaurant-porta-venezia-how-to-book-and-order-for-two.html).
 
 ### Why booking matters
 
