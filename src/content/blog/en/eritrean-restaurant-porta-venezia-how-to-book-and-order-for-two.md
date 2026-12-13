@@ -21,6 +21,8 @@ Al Sicomoro is at Via Panfilo Castaldi 19, 20124 Milan. The [contact page](/en/c
 
 The restaurant is open Tuesday to Sunday, 12:00 to 15:00 for lunch and 18:30 to 23:00 for dinner. Monday is closed. That is the easiest mistake to make, so if you had a Monday night in mind, pick another day.
 
+![Inside the dining room at Al Sicomoro on Via Panfilo Castaldi 19 in Porta Venezia](/images/tree.jpg)
+
 ## Booking: three ways, and what to tell them
 
 The dining room is small, so booking is recommended. You can reserve on [TheFork](https://www.thefork.it/ristorante/ristorante-al-sicomoro-r860688), call 02 2563527, or message on [WhatsApp](https://wa.me/393514313058). TheFork is handy if you want to see at a glance whether your date has a table. For anything beyond a plain reservation, the phone or WhatsApp is more direct.
@@ -38,6 +40,8 @@ You order dish by dish from the menu, and the main dishes come with homemade inj
 
 For two people, a sensible rule of thumb (it is ours, not the restaurant's) is two main dishes to share plus one small plate to start. If you are still hungry halfway through, add a dish. Starting small is easier than sending half a table back. The menu is precise about the small plates: meat sambusa comes as 2 pieces, vegetable sambusa as 1 piece, and categna as 4 pieces.
 
+![Crispy meat sambusa served as a starter at Al Sicomoro](/images/sambusa-di-carne.jpg)
+
 ## Three orders for two, with the bill
 
 These combinations use the online menu prices as of 13 December 2026. They count food only. Drinks, desserts and any other lines on the bill are not included.
@@ -49,6 +53,10 @@ These combinations use the online menu prices as of 13 December 2026. They count
 | Beef cooked or raw, your call | Kitfo (€18), Vegetarian Zighini (€16), Meat Sambusa (€3) | €37 |
 
 In the third order, kitfo is finely minced beef with clarified butter and mitmita, and you can have it cooked, raw or rare. You choose when you order. The vegetarian zighini next to it gives you the contrast: lentils, shiro (chickpea purée), chard, turnip and carrots.
+
+![Vegetarian zighini with lentils, shiro, and greens served on injera](/images/vegan.jpg)
+
+![Kitfo served on injera at Al Sicomoro in Milan](/images/kitfo.jpg)
 
 Drinks are priced separately: a 0.75 water is €3, a 33 cl beer €4, and the traditional Eritrean or Ethiopian beer €5. Water plus two 33 cl beers adds €11. Check the menu before you go, as prices can change.
 

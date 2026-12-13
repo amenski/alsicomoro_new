@@ -21,6 +21,8 @@ Al Sicomoro è in Via Panfilo Castaldi 19, 20124 Milano. La pagina [contatti](/c
 
 Si mangia dal martedì alla domenica, dalle 12:00 alle 15:00 e dalle 18:30 alle 23:00. Il lunedì è chiuso, ed è l'errore più facile da fare: se avete in mente una cena eritrea di lunedì, cambiate giorno.
 
+![Interno della sala di Al Sicomoro in Via Panfilo Castaldi 19, a Porta Venezia](/images/tree.jpg)
+
 ## Prenotare: tre canali e cosa dire
 
 La sala è piccola, quindi la prenotazione è consigliata. Puoi prenotare su [TheFork](https://www.thefork.it/ristorante/ristorante-al-sicomoro-r860688), telefonare al 02 2563527 o scrivere su [WhatsApp](https://wa.me/393514313058). TheFork è comodo se vuoi vedere subito se c'è posto nella tua data. Per qualsiasi richiesta in più, telefono e WhatsApp sono più diretti.
@@ -38,6 +40,8 @@ Si ordina alla carta, piatto per piatto, e i piatti principali arrivano serviti 
 
 Per due persone vale una regola pratica, non una regola del ristorante: due piatti principali da dividere e un antipasto per cominciare. Se a metà pasto avete ancora fame, si aggiunge un piatto: partire con meno è più facile che rimandare indietro mezzo tavolo. Sulle porzioni degli antipasti il menu è preciso: la sambusa di carne è da 2 pezzi, quella di verdura è da 1 pezzo, la categna è da 4 pezzi.
 
+![Sambusa di carne croccanti servite come antipasto da Al Sicomoro](/images/sambusa-di-carne.jpg)
+
 ## Tre ordini per due, con il conto
 
 Ecco tre combinazioni fatte con i prezzi del menu online al 13 dicembre 2026. Contano solo i piatti: bevande, dolci e altre voci del conto sono escluse.
@@ -49,6 +53,10 @@ Ecco tre combinazioni fatte con i prezzi del menu online al 13 dicembre 2026. Co
 | Carne cruda o cotta, a scelta | Kitfo (18 €), Zighinì vegetariano (16 €), Sambusa di carne (3 €) | 37 € |
 
 Nel terzo ordine il kitfo, manzo tritato fine con burro chiarificato e mitmita, si può avere cotto, crudo o semicrudo: la cottura la decidete voi al momento dell'ordine. Lo zighinì vegetariano accanto al kitfo porta il contrasto: lenticchie, shiro (crema di ceci), coste, rapa e carote.
+
+![Zighinì vegetariano con lenticchie, shiro e verdure servito su injera](/images/vegan.jpg)
+
+![Kitfo servito su injera da Al Sicomoro a Milano](/images/kitfo.jpg)
 
 Per le bevande: acqua da 0,75 a 3 €, birra da 33 cl a 4 €, birra tipica eritrea o etiope a 5 €. Acqua e due birre da 33 cl aggiungono 11 €. Controlla sempre il menu prima di uscire, perché i prezzi possono cambiare.
 
