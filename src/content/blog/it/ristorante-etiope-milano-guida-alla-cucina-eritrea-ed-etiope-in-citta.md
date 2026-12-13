@@ -12,6 +12,7 @@ related:
   - "ristorante-eritreo-porta-venezia-prenotare-e-ordinare-per-due"
 content_hash: "68610fb404b495f4836d8af280a966b0ea5b8550d72419e835d53748e2705d71"
 ai_assisted: true
+translation: ristorante-eritreo-milano-where-to-eat-eritrean-food-and-how-to-order-it
 ---
 
 Gli elementi che definiscono la cucina eritrea ed etiope

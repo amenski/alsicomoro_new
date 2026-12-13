@@ -11,6 +11,7 @@ related:
   - "eritrean-restaurant-porta-venezia-how-to-book-and-order-for-two"
 content_hash: "756e9acbf27189bed5bc5c7782b9d430a810c437186fdffc4ca8bbf9d188e56b"
 ai_assisted: true
+translation: qual-e-il-piatto-tipico-dell-eritrea
 ---
 
 Zighinì is the stew most people order on their first Eritrean dinner. It is slow-cooked meat, or a spread of pulses and vegetables in the vegetarian version, built on a berberè base and served on top of injera, the sour fermented flatbread that doubles as plate and cutlery. In Milan, Al Sicomoro serves it in Porta Venezia. This is what the dish is, how it is served, and how to order it without guessing.

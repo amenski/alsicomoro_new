@@ -12,6 +12,7 @@ related:
   - "eritrean-restaurant-porta-venezia-how-to-book-and-order-for-two"
 content_hash: "0cd04f5bba326a80e06dae52d6a24bee5008db853bb47d5db5a686aacf6e26e6"
 ai_assisted: true
+translation: ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta
 ---
 
 Searching for a ristorante eritreo Milano is not like looking for another pizza or risotto address. The cuisine has its own logic: fermented flatbread, spice-heavy stews, and a table built around sharing. The practical questions are what to order, what it costs, and how to secure a table in a small dining room.

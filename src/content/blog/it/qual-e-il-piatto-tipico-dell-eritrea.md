@@ -12,6 +12,7 @@ related:
   - "ristorante-eritreo-porta-venezia-prenotare-e-ordinare-per-due"
 content_hash: "f6bb509d04a62f03773e1b86eab6af67f6333c4e9365ddfcfcfb79ae4904c3cd"
 ai_assisted: true
+translation: zighini-a-milano
 ---
 
 La risposta in breve

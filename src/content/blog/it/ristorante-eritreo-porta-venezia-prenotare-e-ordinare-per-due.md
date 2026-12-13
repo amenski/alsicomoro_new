@@ -1,5 +1,5 @@
 ---
-title: "Ristorante eritreo a Porta Venezia: come prenotare e ordinare per due"
+title: "Ristorante eritreo a Porta Venezia: prenotare e ordinare per due"
 description: "Come prenotare da Al Sicomoro a Porta Venezia e ordinare per due: orari, cosa dire in prenotazione e tre ordini di esempio con il conto fatto sul menu."
 date: 2026-12-13
 image: /images/zigni-overhead.jpg
