@@ -10,6 +10,7 @@ related:
   - "la-cucina-eritrea-e-come-quella-etiope"
   - "ristorante-africano-vicino-a-me"
   - "ristorante-eritreo-porta-venezia-prenotare-e-ordinare-per-due"
+  - "cucina-eritrea-etiope-vegetariana-vegana-milano"
 content_hash: "f6bb509d04a62f03773e1b86eab6af67f6333c4e9365ddfcfcfb79ae4904c3cd"
 ai_assisted: true
 translation: zighini-a-milano
@@ -46,7 +47,7 @@ Lo zighinì si porta al centro del tavolo e si mangia con le mani, usando pezzet
 Le varianti: carne, pesce, vegetariano
 --------------------------------------
 
-Lo zighinì non è una ricetta unica. [La definizione più diffusa parla di uno spezzatino di carne o pesce piccante cotto in un intingolo](https://www.mamafood.it/lo-zighini/), e nella pratica di ristorante si aggiunge la versione vegetariana, spesso a base di legumi e verdure. Il punto fermo resta il condimento: il berberè, con la sua piccantezza aromatica, determina il carattere del piatto in tutte le versioni.
+Lo zighinì non è una ricetta unica. [La definizione più diffusa parla di uno spezzatino di carne o pesce piccante cotto in un intingolo](https://www.mamafood.it/lo-zighini/), e nella pratica di ristorante si aggiunge la versione vegetariana, spesso a base di legumi e verdure. Il punto fermo resta il condimento: il berberè, con la sua piccantezza aromatica, determina il carattere del piatto in tutte le versioni. Per i piatti senza carne di Al Sicomoro c'è una [guida dedicata](/blog/cucina-eritrea-etiope-vegetariana-vegana-milano.html).
 
 Dove mangiarlo a Milano
 -----------------------

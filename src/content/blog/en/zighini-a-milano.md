@@ -9,6 +9,7 @@ related:
   - "ristorante-eritreo-milano-where-to-eat-eritrean-food-and-how-to-order-it"
   - "is-eritrean-food-like-ethiopian"
   - "eritrean-restaurant-porta-venezia-how-to-book-and-order-for-two"
+  - "vegan-eritrean-ethiopian-food-milan"
 content_hash: "756e9acbf27189bed5bc5c7782b9d430a810c437186fdffc4ca8bbf9d188e56b"
 ai_assisted: true
 translation: qual-e-il-piatto-tipico-dell-eritrea
@@ -39,7 +40,7 @@ The two versions are different dishes rather than one recipe with a swap.
 * **Zighinì di carne** is a beef or chicken stew in berberè. At Al Sicomoro it comes with shiro (chickpea purée), lentils and salad, and costs €17.
 * **Zighinì vegetariano** is a spread of several preparations on one injera: red and yellow lentils, salad, shiro, hamli (chard), alicia (cabbage, beans and potatoes) and turnip with carrots. At Al Sicomoro it costs €16.
 
-Every dish on the menu is served with homemade injera, so the bread is not a separate order. The full list, with the other stews, is on the [menu page](/en/menu.html).
+Every dish on the menu is served with homemade injera, so the bread is not a separate order. The full list, with the other stews, is on the [menu page](/en/menu.html). All the meat-free dishes, with prices and what to ask the staff, are in our guide to [vegetarian and vegan Eritrean and Ethiopian food in Milan](/en/blog/vegan-eritrean-ethiopian-food-milan.html).
 
 How to order zighinì without over-ordering
 ------------------------------------------
