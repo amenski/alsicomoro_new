@@ -1,6 +1,6 @@
 ---
-title: "Ristorante eritreo a Porta Venezia: prenotare e ordinare per due"
-description: "Come prenotare da Al Sicomoro a Porta Venezia e ordinare per due: orari, cosa dire in prenotazione e tre ordini di esempio con il conto fatto sul menu."
+title: "Ristorante eritreo ed etiope a Porta Venezia: prenotare e ordinare per due"
+description: "Come prenotare da Al Sicomoro, ristorante eritreo ed etiope a Porta Venezia, e ordinare per due: orari, cosa dire e tre ordini con il conto."
 date: 2026-12-13
 image: /images/zigni-overhead.jpg
 imageAlt: "Zighinì servito su injera da Al Sicomoro, visto dall'alto"
@@ -13,13 +13,15 @@ draft: false
 ai_assisted: true
 ---
 
-Se cerchi un ristorante eritreo a Porta Venezia per una cena in due, le domande sono poche e pratiche: come ci arrivo, come prenoto, quanti piatti ordino e quanto spendo. Qui trovi le risposte per Al Sicomoro, con tre ordini di esempio e il conto fatto sui prezzi del [menu](/menu.html).
+Se cerchi un ristorante eritreo ed etiope a Porta Venezia per una cena in due, le domande sono poche e pratiche: come ci arrivo, come prenoto, quanti piatti ordino e quanto spendo. Qui trovi le risposte per Al Sicomoro, con tre ordini di esempio e il conto fatto sui prezzi del [menu](/menu.html).
+
+Al Sicomoro ha una sola cucina, eritrea ed etiope, e un unico menu: non devi scegliere tra le due, si ordina tutto insieme.
 
 ## Arrivare e scegliere il turno
 
 Al Sicomoro è in Via Panfilo Castaldi 19, 20124 Milano. La pagina [contatti](/contatti.html) indica circa 200 metri da Porta Venezia (M1), cioè a due passi dalla metro.
 
-Si mangia dal martedì alla domenica, dalle 12:00 alle 15:00 e dalle 18:30 alle 23:00. Il lunedì è chiuso, ed è l'errore più facile da fare: se avete in mente una cena eritrea di lunedì, cambiate giorno.
+Si mangia dal martedì alla domenica, dalle 12:00 alle 15:00 e dalle 18:30 alle 23:00. Il lunedì è chiuso, ed è l'errore più facile da fare: se avete in mente una cena eritrea o etiope di lunedì, cambiate giorno.
 
 ![Interno della sala di Al Sicomoro in Via Panfilo Castaldi 19, a Porta Venezia](/images/tree.jpg)
 
@@ -62,7 +64,7 @@ Per le bevande: acqua da 0,75 a 3 €, birra da 33 cl a 4 €, birra tipica erit
 
 ## Cosa non troverai
 
-Non c'è consegna a domicilio, non c'è asporto e non si ordina online: il pasto si fa a tavola, in sala. Nel menu non ci sono piatti di pesce. Vale la pena dirlo perché chi legge di cucina eritrea trova spesso il Mar Rosso e il pesce (le differenze con l'Etiopia sono spiegate in [questa guida](/blog/la-cucina-eritrea-e-come-quella-etiope.html)) e può aspettarsi di trovarlo anche qui.
+Non c'è consegna a domicilio, non c'è asporto e non si ordina online: il pasto si fa a tavola, in sala. Nel menu non ci sono piatti di pesce: la carta è fatta di carne, legumi e verdure, quindi chi cerca il pesce deve saperlo prima di prenotare.
 
 ## Dopo il pasto
 
@@ -82,6 +84,6 @@ Sì, il menu ha una sezione vegetariano e vegano. Per un ingrediente preciso chi
 
 No. Niente asporto, niente consegna, niente ordini online.
 
-Prenotare è la parte più semplice: [TheFork](https://www.thefork.it/ristorante/ristorante-al-sicomoro-r860688), telefono o WhatsApp bastano. Se è la tua prima volta e vuoi capire il piatto da cui partire, leggi [qual è il piatto tipico dell'Eritrea](/blog/qual-e-il-piatto-tipico-dell-eritrea.html); per il quadro generale della cucina in città c'è la [guida ai ristoranti etiopi ed eritrei a Milano](/blog/ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta.html).
+Prenotare è la parte più semplice: [TheFork](https://www.thefork.it/ristorante/ristorante-al-sicomoro-r860688), telefono o WhatsApp bastano. Se è la tua prima volta e vuoi capire il piatto da cui partire, leggi [qual è il piatto tipico dell'Eritrea](/blog/qual-e-il-piatto-tipico-dell-eritrea.html); per il quadro generale della cucina eritrea ed etiope in città c'è la [guida ai ristoranti etiopi ed eritrei a Milano](/blog/ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta.html).
 
 *Questo articolo è stato scritto con l'aiuto dell'intelligenza artificiale e rivisto da una persona prima della pubblicazione.*

@@ -1,6 +1,6 @@
 ---
-title: "Eritrean Restaurant in Porta Venezia: How to Book and Order for Two"
-description: "How to book Al Sicomoro in Porta Venezia and order for two: opening hours, what to say when you reserve, and three sample orders priced from the menu."
+title: "Eritrean and Ethiopian Restaurant in Porta Venezia: Book and Order for Two"
+description: "How to book Al Sicomoro, an Eritrean and Ethiopian restaurant in Porta Venezia, and order for two: hours, what to say, three sample orders priced."
 date: 2026-12-13
 image: /images/zigni-overhead.jpg
 imageAlt: "Zighini served on injera at Al Sicomoro, seen from above"
@@ -13,7 +13,9 @@ draft: false
 ai_assisted: true
 ---
 
-Planning dinner for two at an Eritrean restaurant in Porta Venezia comes down to four questions: how do I get there, how do I book, how many dishes do I order, and what will it cost. Here are the answers for Al Sicomoro, with three sample orders priced from the [menu](/en/menu.html).
+Planning dinner for two at an Eritrean and Ethiopian restaurant in Porta Venezia comes down to four questions: how do I get there, how do I book, how many dishes do I order, and what will it cost. Here are the answers for Al Sicomoro, with three sample orders priced from the [menu](/en/menu.html).
+
+Al Sicomoro has one kitchen, Eritrean and Ethiopian together, and a single menu. You don't pick between the two. You order everything side by side.
 
 ## Getting there and picking a sitting
 
@@ -62,7 +64,7 @@ Drinks are priced separately: a 0.75 water is €3, a 33 cl beer €4, and the t
 
 ## What you will not find
 
-There is no delivery, no takeaway and no online ordering. The meal happens at the table. There are also no fish dishes on the menu. That is worth saying because anyone reading about Eritrean food runs into the Red Sea and its seafood quickly (the differences with Ethiopian cooking are covered in [this guide](/en/blog/is-eritrean-food-like-ethiopian.html)), and may expect to find fish here too.
+There is no delivery, no takeaway and no online ordering. The meal happens at the table. There are also no fish dishes on the menu: it is built on meat, pulses and vegetables, so if you want fish, know that before you book.
 
 ## After the meal
 
@@ -82,6 +84,6 @@ Yes, the menu has a vegetarian and vegan section. For a specific ingredient, ask
 
 No. No takeaway, no delivery, no online orders.
 
-Booking is the easy part: TheFork, a phone call or a WhatsApp message is enough. If this is your first time, our guide to [how to order zighini](/en/blog/zighini-a-milano.html) goes dish by dish, and the [guide to Eritrean food in Milan](/en/blog/ristorante-eritreo-milano-where-to-eat-eritrean-food-and-how-to-order-it.html) covers the wider picture.
+Booking is the easy part: TheFork, a phone call or a WhatsApp message is enough. If this is your first time, our guide to [how to order zighini](/en/blog/zighini-a-milano.html) goes dish by dish, and the [guide to Eritrean and Ethiopian food in Milan](/en/blog/ristorante-eritreo-milano-where-to-eat-eritrean-food-and-how-to-order-it.html) covers the wider picture.
 
 *This article was written with AI assistance and reviewed by a human before publication.*
