@@ -10,6 +10,7 @@ related:
   - "la-cucina-eritrea-e-come-quella-etiope"
   - "ristorante-africano-vicino-a-me"
   - "ristorante-eritreo-porta-venezia-prenotare-e-ordinare-per-due"
+  - "cucina-eritrea-etiope-vegetariana-vegana-milano"
 content_hash: "68610fb404b495f4836d8af280a966b0ea5b8550d72419e835d53748e2705d71"
 ai_assisted: true
 translation: ristorante-eritreo-milano-where-to-eat-eritrean-food-and-how-to-order-it
@@ -60,7 +61,7 @@ Sì, è la formula tradizionale: si strappa l'injera e si raccoglie il boccone d
 
 ### Ci sono piatti vegani?
 
-Sì. La cucina etiope ed eritrea include molte preparazioni a base di legumi e cereali, favorite anche dall'influenza della religione ortodossa ([cucina etiope ed eritrea vegan friendly](https://www.ioscelgoveg.it/cucina-etiope-eritrea-vegan/)). In fase d'ordine conviene comunque chiedere conferma su burro chiarificato e condimenti.
+Sì. La cucina etiope ed eritrea include molte preparazioni a base di legumi e cereali, favorite anche dall'influenza della religione ortodossa ([cucina etiope ed eritrea vegan friendly](https://www.ioscelgoveg.it/cucina-etiope-eritrea-vegan/)). In fase d'ordine conviene comunque chiedere conferma su burro chiarificato e condimenti. I piatti senza carne del menu, con prezzi e ordini di esempio, sono nella guida alla [cucina eritrea ed etiope vegetariana e vegana a Milano](/blog/cucina-eritrea-etiope-vegetariana-vegana-milano.html).
 
 ### Quanto dura la cerimonia del caffè?
 

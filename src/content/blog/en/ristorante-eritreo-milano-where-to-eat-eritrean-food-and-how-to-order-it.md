@@ -10,6 +10,7 @@ related:
   - "how-to-find-an-african-restaurant-near-you-and-check-it-before-you-book"
   - "is-eritrean-food-like-ethiopian"
   - "eritrean-restaurant-porta-venezia-how-to-book-and-order-for-two"
+  - "vegan-eritrean-ethiopian-food-milan"
 content_hash: "0cd04f5bba326a80e06dae52d6a24bee5008db853bb47d5db5a686aacf6e26e6"
 ai_assisted: true
 translation: ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta
@@ -53,7 +54,7 @@ Menu items are priced individually, not per person, and dishes are designed to b
 * Sambusa di carne — €3; Sambusa di verdura — €1,50
 * Categna — €3
 
-Because portions are shared, the sensible approach for two people is two mains plus one or two small plates. That gives more variety than an individual-plate menu would put on the table, without ordering more than the two of you can finish.
+Not eating meat? See the [vegetarian and vegan dishes on the menu](/en/blog/vegan-eritrean-ethiopian-food-milan.html). Because portions are shared, the sensible approach for two people is two mains plus one or two small plates. That gives more variety than an individual-plate menu would put on the table, without ordering more than the two of you can finish.
 
 Hours, booking and practical limits
 -----------------------------------
