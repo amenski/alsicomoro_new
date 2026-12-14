@@ -17,7 +17,7 @@ If you don't eat meat, the Eritrean and Ethiopian menu at Al Sicomoro in Porta V
 
 ## What on the menu has no meat
 
-There is one kitchen, Eritrean and Ethiopian together, and the vegetarian dishes sit on the same menu as everything else. The menu describes the vegetarian and vegan cooking as built on pulses and spiced vegetables, and every dish comes with homemade injera. These are the meat-free dishes, at [menu](/en/menu.html) prices on 14 December 2026:
+There is one kitchen, Eritrean and Ethiopian together, and the vegetarian dishes sit on the same menu as everything else. The menu describes the vegetarian and vegan cooking as built on pulses and spiced vegetables, and every dish comes with homemade injera. These are the meat-free dishes from the Appetizers and Vegetarian / Vegan sections, at [menu](/en/menu.html) prices on 14 December 2026:
 
 | Dish | What's in it, according to the menu | Price |
 | --- | --- | --- |
@@ -26,8 +26,6 @@ There is one kitchen, Eritrean and Ethiopian together, and the vegetarian dishes
 | Fir Fir with Eggs | The same dish, with eggs | €18 |
 | Vegetable Sambusa | Vegetarian pastry with lentils or chard, 1 piece | €1.50 |
 | Categna | 4 pieces of freshly toasted injera, with clarified butter and berbere or with lentils | €3 |
-
-![Vegetarian platter on injera with red and yellow lentils, cooked greens, beetroot and salad](/images/vegan.jpg)
 
 Start with the vegetarian zighini if it's your first time. It is a taste of everything on one injera. Fir fir is a different thing: here the injera itself is the ingredient, sautéed with tomato, onion and berbere.
 
@@ -75,6 +73,6 @@ The Vegetarian Fir Fir is egg-free, but the menu doesn't label it vegan. Ask the
 
 ### Can I eat a full meal here without meat?
 
-Yes. The menu has two meat-free main dishes (the vegetarian zighini and the vegetarian fir fir) plus vegetable starters. To see how the rest of the menu works, read [how to order zighini](/en/blog/zighini-a-milano.html) or the [guide to Eritrean and Ethiopian food in Milan](/en/blog/ristorante-eritreo-milano-where-to-eat-eritrean-food-and-how-to-order-it.html).
+Yes. The menu has three meat-free main dishes (the vegetarian zighini, the vegetarian fir fir and the fir fir with eggs) plus vegetable starters. To see how the rest of the menu works, read [how to order zighini](/en/blog/zighini-a-milano.html) or the [guide to Eritrean and Ethiopian food in Milan](/en/blog/ristorante-eritreo-milano-where-to-eat-eritrean-food-and-how-to-order-it.html).
 
 *This article was written with AI assistance and reviewed by a human before publication.*

@@ -17,7 +17,7 @@ Se non mangi carne, il menu eritreo ed etiope di Al Sicomoro, a Porta Venezia, h
 
 ## Cosa c'è nel menu senza carne
 
-La cucina è una sola, eritrea ed etiope, e i piatti vegetariani sono nel menu accanto a tutti gli altri. Il menu dice che la cucina vegetariana e vegana è fatta di legumi e verdure speziate, e che ogni piatto arriva con injera fatta in casa. Questi sono i piatti senza carne, con i prezzi del [menu](/menu.html) al 14 dicembre 2026:
+La cucina è una sola, eritrea ed etiope, e i piatti vegetariani sono nel menu accanto a tutti gli altri. Il menu dice che la cucina vegetariana e vegana è fatta di legumi e verdure speziate, e che ogni piatto arriva con injera fatta in casa. Questi sono i piatti senza carne delle sezioni Antipasti e Vegetariano / Vegano, con i prezzi del [menu](/menu.html) al 14 dicembre 2026:
 
 | Piatto | Cosa c'è, secondo il menu | Prezzo |
 | --- | --- | --- |
@@ -26,8 +26,6 @@ La cucina è una sola, eritrea ed etiope, e i piatti vegetariani sono nel menu a
 | Fir Fir con uova | Come sopra, con le uova | 18 € |
 | Sambusa di verdura | Fagottino vegetariano con lenticchie o coste, 1 pezzo | 1,50 € |
 | Categna | 4 pezzi di injera tostata al momento, con burro chiarificato e berberè oppure con lenticchie | 3 € |
-
-![Piatto vegetariano su injera con lenticchie rosse e gialle, verdure cotte, barbabietola e insalata](/images/vegan.jpg)
 
 Lo zighinì vegetariano è il piatto da cui partire se è la tua prima volta: è un assaggio di tutto, su un'unica injera. Il fir fir è un'altra cosa: qui l'injera stessa diventa l'ingrediente, saltata in padella con pomodoro, cipolla e berberè.
 
@@ -75,6 +73,6 @@ Il Fir Fir vegetariano è senza uova, ma il menu non lo etichetta come vegano. C
 
 ### Posso mangiare qui solo piatti senza carne?
 
-Sì, il menu ha due piatti principali senza carne (lo zighinì vegetariano e il fir fir vegetariano) più gli antipasti di verdura. Se vuoi capire come funziona il resto del menu, leggi [qual è il piatto tipico dell'Eritrea](/blog/qual-e-il-piatto-tipico-dell-eritrea.html) o la [guida ai ristoranti etiopi ed eritrei a Milano](/blog/ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta.html).
+Sì, il menu ha tre piatti principali senza carne (lo zighinì vegetariano, il fir fir vegetariano e il fir fir con uova) più gli antipasti di verdura. Se vuoi capire come funziona il resto del menu, leggi [qual è il piatto tipico dell'Eritrea](/blog/qual-e-il-piatto-tipico-dell-eritrea.html) o la [guida ai ristoranti etiopi ed eritrei a Milano](/blog/ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta.html).
 
 *Questo articolo è stato scritto con l'aiuto dell'intelligenza artificiale e rivisto da una persona prima della pubblicazione.*
