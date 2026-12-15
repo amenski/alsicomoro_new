@@ -1,8 +1,8 @@
 ---
-title: "Come trovare un ristorante africano vicino a te e verificarlo prima di prenotare"
-description: "Directory di recensioni, app di consegna e siti dei ristoranti non si equivalgono. Come leggere ogni risultato e quattro domande da fare prima di prenotare."
+title: "Ristorante africano a Milano vicino a te: cosa verificare"
+description: "Directory, app di consegna e siti dei ristoranti non si equivalgono. Come leggere i risultati a Milano e quattro controlli prima di prenotare."
 date: 2026-10-23
-updatedDate: 2026-12-03
+updatedDate: 2026-12-15
 keyword: "ristorante africano vicino a me"
 translation: how-to-find-an-african-restaurant-near-you-and-check-it-before-you-book
 related:

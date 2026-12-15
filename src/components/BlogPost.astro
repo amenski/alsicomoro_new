@@ -66,13 +66,15 @@ const articleSchema = {
 };
 
 const { Content } = await render(post);
+const suffixed = `${title} | Al Sicomoro`;
+const pageTitle = suffixed.length <= 60 ? suffixed : title;
 ---
 
 <BaseLayout
   lang={lang}
   page="blog"
   path={path}
-  title={`${title} | Al Sicomoro`}
+  title={pageTitle}
   description={description}
   ogImage={ogImage}
   ogImageAlt={imageAlt ?? title}

@@ -1,7 +1,7 @@
 ---
-title: "Ristorante etiope Milano: guida alla cucina eritrea ed etiope in città"
-description: "Injera, berberè e piatti condivisi: come riconoscere un vero ristorante etiope o eritreo a Milano, cosa ordinare, quanto si spende e come prenotare a Porta Venezia."
-updatedDate: 2026-12-03
+title: "Ristorante etiope ed eritreo a Milano: guida al menu"
+description: "Injera, berberè e piatti condivisi: guida alla cucina etiope ed eritrea a Milano, cosa ordinare, prezzi indicativi e come prenotare a Porta Venezia."
+updatedDate: 2026-12-15
 date: 2026-10-23
 slug: "ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta"
 keyword: "ristorante etiope milano: guida alla cucina eritrea ed etiope in città"

@@ -1,9 +1,9 @@
 ---
-title: "How to Find an African Restaurant Near You and Check It Before You Book"
+title: "African Restaurant in Milan: How to Check Before Booking"
 description: "Review directories, delivery apps and restaurant sites are not interchangeable. How to read each result, and four questions to ask before you book."
 translation: ristorante-africano-vicino-a-me
 date: 2026-10-23
-updatedDate: 2026-12-03
+updatedDate: 2026-12-15
 slug: "how-to-find-an-african-restaurant-near-you-and-check-it-before-you-book"
 keyword: "african restaurant near me"
 related:

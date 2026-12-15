@@ -1,7 +1,8 @@
 ---
-title: "Ristorante eritreo ed etiope a Porta Venezia: prenotare e ordinare per due"
+title: "Ristorante eritreo ed etiope Porta Venezia: cena per due"
 description: "Come prenotare da Al Sicomoro, ristorante eritreo ed etiope a Porta Venezia, e ordinare per due: orari, cosa dire e tre ordini con il conto."
 date: 2026-12-13
+updatedDate: 2026-12-15
 image: /images/zigni-overhead.jpg
 imageAlt: "Zighinì servito su injera da Al Sicomoro, visto dall'alto"
 translation: eritrean-restaurant-porta-venezia-how-to-book-and-order-for-two

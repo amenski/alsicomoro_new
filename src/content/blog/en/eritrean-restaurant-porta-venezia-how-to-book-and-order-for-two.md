@@ -1,7 +1,8 @@
 ---
-title: "Eritrean and Ethiopian Restaurant in Porta Venezia: Book and Order for Two"
+title: "Eritrean & Ethiopian Restaurant Porta Venezia: For Two"
 description: "How to book Al Sicomoro, an Eritrean and Ethiopian restaurant in Porta Venezia, and order for two: hours, what to say, three sample orders priced."
 date: 2026-12-13
+updatedDate: 2026-12-15
 image: /images/zigni-overhead.jpg
 imageAlt: "Zighini served on injera at Al Sicomoro, seen from above"
 translation: ristorante-eritreo-porta-venezia-prenotare-e-ordinare-per-due
