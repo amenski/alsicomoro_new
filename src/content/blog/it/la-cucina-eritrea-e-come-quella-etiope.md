@@ -5,6 +5,7 @@ date: 2026-11-22
 updatedDate: 2026-12-15
 translation: is-eritrean-food-like-ethiopian
 related:
+  - "cucina-eritrea-piatti-tipici"
   - "qual-e-il-piatto-tipico-dell-eritrea"
   - "ristorante-etiope-milano-guida-alla-cucina-eritrea-ed-etiope-in-citta"
   - "cucina-eritrea-etiope-vegetariana-vegana-milano"
@@ -38,7 +39,7 @@ Un pasto completo mette insieme sullo stesso piatto condiviso gli stufati di car
 
 Da **Al Sicomoro**, ristorante eritreo ed etiope in Porta Venezia (Via Panfilo Castaldi 19, Milano), non devi scegliere tra cucina eritrea o cucina etiope: la cucina è una sola e il [menu](/menu.html) riunisce le due tradizioni sullo stesso tavolo.
 
-I due elementi che fanno la differenza si preparano in casa ogni settimana: l'injera nasce da tre giorni di fermentazione naturale del teff, e il berberè viene preparato internamente tostando e macinando oltre dodici spezie. I piatti si ordinano alla carta e arrivano da condividere: per esempio Zighinì di carne a 17 €, Kitfo a 18 €, Zighinì vegetariano a 16 € e Fir Fir vegetariano a 15 €. Per una panoramica dei piatti senza carne c'è la [guida vegetariana e vegana](/blog/cucina-eritrea-etiope-vegetariana-vegana-milano.html); se vuoi capire cos'è lo zighinì prima di ordinare, leggi la [guida allo zighinì](/blog/qual-e-il-piatto-tipico-dell-eritrea.html).
+I due elementi che fanno la differenza si preparano in casa ogni settimana: l'injera nasce da tre giorni di fermentazione naturale del teff, e il berberè viene preparato internamente tostando e macinando oltre dodici spezie. I piatti si ordinano alla carta e arrivano da condividere: per esempio Zighinì di carne a 17 €, Kitfo a 18 €, Zighinì vegetariano a 16 € e Fir Fir vegetariano a 15 €. Per una panoramica dei piatti senza carne c'è la [guida vegetariana e vegana](/blog/cucina-eritrea-etiope-vegetariana-vegana-milano.html); se vuoi capire cos'è lo zighinì prima di ordinare, leggi la [guida allo zighinì](/blog/qual-e-il-piatto-tipico-dell-eritrea.html). Tutti gli altri nomi del menu, da shiro a kitfo, sono spiegati uno per uno nella guida ai [piatti tipici della cucina eritrea ed etiope](/blog/cucina-eritrea-piatti-tipici.html).
 
 Prima di prenotare tieni presenti due dettagli pratici: la carta è interamente basata su carne, legumi e verdure (**non ci sono piatti di pesce**), e si mangia solo in sala (niente consegna a domicilio, asporto né ordini online). Al Sicomoro è aperto dal martedì alla domenica, 12:00–15:00 e 18:30–23:00 (chiuso lunedì). La sala è raccolta, quindi conviene prenotare tramite TheFork, telefono o WhatsApp dalla pagina [contatti](/contatti.html); su richiesta è disponibile anche la cerimonia del caffè etiope.
 
