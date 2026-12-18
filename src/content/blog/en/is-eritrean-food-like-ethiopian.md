@@ -6,6 +6,7 @@ updatedDate: 2026-12-15
 slug: "is-eritrean-food-like-ethiopian"
 keyword: "eritrean vs ethiopian food"
 related:
+  - "eritrean-food-dishes-explained"
   - "zighini-a-milano"
   - "ristorante-eritreo-milano-where-to-eat-eritrean-food-and-how-to-order-it"
   - "vegan-eritrean-ethiopian-food-milan"
@@ -41,7 +42,7 @@ Both traditions place spiced meat stews (such as zighinì and kitfo) side by sid
 
 At **Al Sicomoro**, an Eritrean and Ethiopian restaurant in Milan's Porta Venezia (Via Panfilo Castaldi 19), you do not have to choose between the two labels. It is one kitchen and one [menu](/en/menu.html) serving this shared Eritrean and Ethiopian tradition.
 
-The two fundamentals that define a good platter are made in house: injera is prepared through three days of natural teff fermentation, and the berberè is blended on site from over twelve toasted and ground spices. Dishes are ordered à la carte to share, including Zighinì di carne (€17), Kitfo (€18), Zighinì vegetariano (€16), and Fir Fir vegetariano (€15). For plant-based options, read our [vegan Eritrean and Ethiopian food guide](/en/blog/vegan-eritrean-ethiopian-food-milan.html); if you are new to the signature stew, see [how to order zighinì in Milan](/en/blog/zighini-a-milano.html).
+The two fundamentals that define a good platter are made in house: injera is prepared through three days of natural teff fermentation, and the berberè is blended on site from over twelve toasted and ground spices. Dishes are ordered à la carte to share, including Zighinì di carne (€17), Kitfo (€18), Zighinì vegetariano (€16), and Fir Fir vegetariano (€15). For plant-based options, read our [vegan Eritrean and Ethiopian food guide](/en/blog/vegan-eritrean-ethiopian-food-milan.html); if you are new to the signature stew, see [how to order zighinì in Milan](/en/blog/zighini-a-milano.html). Every other name on the menu, from shiro to kitfo, is explained one by one in our guide to [Eritrean and Ethiopian dishes](/en/blog/eritrean-food-dishes-explained.html).
 
 Two practical notes before you go: the menu is built entirely around meat, pulses, and vegetables (**there are no fish dishes on the menu**), and Al Sicomoro is dine-in only (no delivery, no takeaway, and no online ordering). Opening hours are Tuesday to Sunday, 12:00–15:00 and 18:30–23:00 (closed Monday). The dining room is small, so booking ahead via TheFork, phone, or WhatsApp on the [contact page](/en/contatti.html) is recommended; the Ethiopian coffee ceremony is also available on request.
 
