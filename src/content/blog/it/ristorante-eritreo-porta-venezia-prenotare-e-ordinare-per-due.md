@@ -39,7 +39,7 @@ Cose da dire subito, perché cambiano il modo in cui si organizza il tavolo:
 
 ## Come funziona l'ordine in due
 
-Si ordina alla carta, piatto per piatto, e i piatti principali arrivano serviti con injera fatta in casa: il pane non si ordina a parte. Tutto va al centro del tavolo e si mangia con le mani, strappando l'injera per raccogliere il boccone.
+Si ordina alla carta, piatto per piatto, e i piatti principali arrivano serviti con injera fatta in casa: il pane non si ordina a parte. Tutto va al centro del tavolo e si mangia con le mani, strappando l'injera per raccogliere il boccone: se è la prima volta, ecco [come si mangia l'injera](/blog/come-si-mangia-injera.html) passo per passo.
 
 Per due persone vale una regola pratica, non una regola del ristorante: due piatti principali da dividere e un antipasto per cominciare. Se a metà pasto avete ancora fame, si aggiunge un piatto: partire con meno è più facile che rimandare indietro mezzo tavolo. Sulle porzioni degli antipasti il menu è preciso: la sambusa di carne è da 2 pezzi, quella di verdura è da 1 pezzo, la categna è da 4 pezzi.
 

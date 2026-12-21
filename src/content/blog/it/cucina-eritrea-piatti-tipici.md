@@ -7,6 +7,7 @@ related:
   - "la-cucina-eritrea-e-come-quella-etiope"
   - "qual-e-il-piatto-tipico-dell-eritrea"
   - "cucina-eritrea-etiope-vegetariana-vegana-milano"
+  - "come-si-mangia-injera"
 draft: false
 ai_assisted: true
 ---
@@ -62,7 +63,7 @@ Se devi scegliere un solo piatto simbolo, è lo zighinì: lo spezzatino rosso al
 
 ## Come si mangia
 
-Il cibo arriva su un vassoio coperto da un'injera grande, con i vari piatti disposti a mucchietti. A parte di solito c'è altra injera arrotolata. Strappi un pezzo di pane con le dita, lo usi per pizzicare un boccone e lo mangi insieme. Per tradizione si usa la mano destra. Nessun piatto individuale: ognuno pesca dalla sua parte del vassoio.
+Il cibo arriva su un vassoio coperto da un'injera grande, con i vari piatti disposti a mucchietti. A parte di solito c'è altra injera arrotolata. Strappi un pezzo di pane con le dita, lo usi per pizzicare un boccone e lo mangi insieme. Per tradizione si usa la mano destra. Nessun piatto individuale: ognuno pesca dalla sua parte del vassoio. Il gesto passo per passo, e come prendere i piatti più scomodi, è nella guida a [come si mangia l'injera](/blog/come-si-mangia-injera.html).
 
 L'injera sotto i piatti assorbe i sughi mentre mangi, e alla fine si mangia anche quella. Per molti è il boccone migliore.
 

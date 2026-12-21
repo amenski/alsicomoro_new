@@ -39,7 +39,7 @@ Mention these when you book, because they change how the table is set up:
 
 ## How ordering works for two
 
-You order dish by dish from the menu, and the main dishes come with homemade injera, so the bread is not a separate order. Everything lands in the middle of the table and you eat with your hands, tearing off injera to pick up each bite.
+You order dish by dish from the menu, and the main dishes come with homemade injera, so the bread is not a separate order. Everything lands in the middle of the table and you eat with your hands, tearing off injera to pick up each bite. First time? Here is [how to eat with injera](/en/blog/how-to-eat-injera.html), step by step.
 
 For two people, a sensible rule of thumb (it is ours, not the restaurant's) is two main dishes to share plus one small plate to start. If you are still hungry halfway through, add a dish. Starting small is easier than sending half a table back. The menu is precise about the small plates: meat sambusa comes as 2 pieces, vegetable sambusa as 1 piece, and categna as 4 pieces.
 

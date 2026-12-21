@@ -7,6 +7,7 @@ related:
   - "is-eritrean-food-like-ethiopian"
   - "zighini-a-milano"
   - "vegan-eritrean-ethiopian-food-milan"
+  - "how-to-eat-injera"
 draft: false
 ai_assisted: true
 ---
@@ -62,7 +63,7 @@ If you only pick one signature dish, it is zighini: the red berbere stew served 
 
 ## How to eat it
 
-The food arrives on a tray lined with one large injera, with each dish in its own small heap. Extra rolled injera usually comes on the side. You tear off a piece of bread with your fingers, use it to pinch up some food, and eat the two together. By tradition you use your right hand. There are no individual plates: everyone eats from their own side of the tray.
+The food arrives on a tray lined with one large injera, with each dish in its own small heap. Extra rolled injera usually comes on the side. You tear off a piece of bread with your fingers, use it to pinch up some food, and eat the two together. By tradition you use your right hand. There are no individual plates: everyone eats from their own side of the tray. The move step by step, and how to pick up the awkward dishes, is in our guide on [how to eat with injera](/en/blog/how-to-eat-injera.html).
 
 The injera underneath soaks up the sauces while you eat, and at the end you eat that too. For many people it is the best bite.
 
