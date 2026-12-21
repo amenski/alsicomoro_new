@@ -21,7 +21,7 @@ The tray comes lined with one large round injera. The dishes you ordered sit on 
 
 The two injeras do different jobs. The rolled one is your cutlery: you tear pieces off it all meal long. The one underneath is tablecloth and plate, and it soaks up the sauces while you eat. You eat that one too, just later.
 
-![Rolled injera next to a bowl of shiro, a spiced chickpea stew](/images/shiro.jpg)
+![Overhead view of a tray lined with porous injera topped with zighini stew](/images/zigni-overhead.jpg)
 
 ## The move, step by step
 

@@ -21,7 +21,7 @@ Il vassoio arriva coperto da un'injera grande e tonda. Sopra ci sono i piatti or
 
 Le due injere hanno ruoli diversi. Quella arrotolata è la tua posata: la strappi a pezzi per tutto il pasto. Quella sotto fa da tovaglia e da piatto, e intanto assorbe i sughi. Si mangia anche lei, ma più avanti.
 
-![Injera arrotolata accanto a una ciotola di shiro, la crema di ceci speziata](/images/shiro.jpg)
+![Vassoio coperto di injera con zighinì al centro, visto dall'alto](/images/zigni-overhead.jpg)
 
 ## Il gesto, passo per passo
 
