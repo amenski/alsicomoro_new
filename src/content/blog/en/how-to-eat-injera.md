@@ -11,7 +11,7 @@ draft: false
 ai_assisted: true
 ---
 
-You eat Ethiopian and Eritrean food with your hands, and the bread is your cutlery. Tear off a piece of injera with your right hand, lay it over the food, pinch it closed and eat the bread and the bite together. There are no individual plates and no fork: everything sits on one tray in the middle of the table.
+You eat Ethiopian and Eritrean food with your hands, and the bread is your cutlery. Tear off a piece of injera with your right hand, lay it over the food, pinch it closed and eat the bread and the bite together. Traditionally there are no individual plates and no forks: everything sits on one tray in the middle of the table.
 
 That sounds easy until you try it. The sauce runs, the piece of bread is too big or too small, and nobody tells you whether the injera under the food is fair game. Below is the move explained properly, how to pick up the awkward dishes, and the few rules that actually matter. If you want to know what is in each dish instead, our guide to [Eritrean and Ethiopian dishes](/en/blog/eritrean-food-dishes-explained.html) goes through them one by one.
 
@@ -79,7 +79,7 @@ The traditional version is made with teff, a very small grain. At Al Sicomoro th
 
 ## After the meal: coffee
 
-You can end the meal with the Ethiopian coffee ceremony, on request: beans roasted at the table, incense and three cups, over about forty minutes. It makes for a longer evening, so ask for it when you book.
+You can end the meal with the Ethiopian coffee ceremony, on request: beans roasted at the table, incense and three cups. It isn't a quick espresso and makes for a longer evening, so ask for it when you book.
 
 ## Try it in Milan
 

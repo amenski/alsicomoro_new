@@ -11,7 +11,7 @@ draft: false
 ai_assisted: true
 ---
 
-Il pasto eritreo ed etiope si mangia con le mani, e la posata è il pane. Strappi un pezzo di injera con la mano destra, lo appoggi sul cibo, chiudi le dita a pinza e porti alla bocca pane e boccone insieme. Niente piatti individuali e niente forchetta: tutto è su un vassoio al centro del tavolo.
+Il pasto eritreo ed etiope si mangia con le mani, e la posata è il pane. Strappi un pezzo di injera con la mano destra, lo appoggi sul cibo, chiudi le dita a pinza e porti alla bocca pane e boccone insieme. Tradizionalmente non ci sono piatti individuali né forchette: tutto è su un vassoio al centro del tavolo.
 
 Detto così sembra semplice. Al primo tentativo però il sugo scivola, il pezzo di pane è troppo grande o troppo piccolo, e non è chiaro se l'injera sotto i piatti si può toccare. Qui sotto c'è il gesto spiegato bene, come prendere i piatti più scomodi e le poche regole che contano davvero. Se cerchi invece cosa c'è dentro ogni piatto, la guida ai [piatti tipici della cucina eritrea ed etiope](/blog/cucina-eritrea-piatti-tipici.html) li elenca uno per uno.
 
@@ -79,7 +79,7 @@ La versione tradizionale si fa con il teff, un cereale piccolissimo. Da Al Sicom
 
 ## Dopo il pasto: il caffè
 
-Il pasto si può chiudere con la cerimonia del caffè etiope, su richiesta: chicchi tostati al tavolo, incenso e tre tazze, per una quarantina di minuti. Allunga la serata, quindi conviene chiederla quando prenoti.
+Il pasto si può chiudere con la cerimonia del caffè etiope, su richiesta: chicchi tostati al tavolo, incenso e tre tazze. Non è un espresso al volo: allunga la serata, quindi conviene chiederla quando prenoti.
 
 ## Provarlo a Milano
 
