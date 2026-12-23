@@ -8,6 +8,7 @@ related:
   - "zighini-a-milano"
   - "vegan-eritrean-ethiopian-food-milan"
   - "how-to-eat-injera"
+  - "eritrean-ethiopian-recipes"
 draft: false
 ai_assisted: true
 ---
@@ -71,7 +72,7 @@ In practice this means you order for the table, not per person: one meat stew, o
 
 ## Home cooking
 
-At home, dishes vary a lot with the time they take. Shiro is quick: spiced chickpea flour stirred into water and cooked with onion. Stews like zighini need long cooking and berbere that was toasted and ground beforehand. Injera is the real test of patience: the teff batter has to ferment for days before it is cooked on a wide griddle, so it has to be planned well before the meal.
+At home, dishes vary a lot with the time they take. Shiro is quick: spiced chickpea flour stirred into water and cooked with onion. Stews like zighini need long cooking and berbere that was toasted and ground beforehand. Injera is the real test of patience: the teff batter has to ferment for days before it is cooked on a wide griddle, so it has to be planned well before the meal. Amounts, steps and a three-day plan for a full dinner are in our [Eritrean and Ethiopian recipes for home cooking](/en/blog/eritrean-ethiopian-recipes.html).
 
 ## Where to try it in Milan
 

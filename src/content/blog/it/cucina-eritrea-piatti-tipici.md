@@ -8,6 +8,7 @@ related:
   - "qual-e-il-piatto-tipico-dell-eritrea"
   - "cucina-eritrea-etiope-vegetariana-vegana-milano"
   - "come-si-mangia-injera"
+  - "ricette-tipiche-eritree-etiopi"
 draft: false
 ai_assisted: true
 ---
@@ -71,7 +72,7 @@ La conseguenza pratica è che si ordina per il tavolo, non a testa: uno spezzati
 
 ## Le ricette di casa
 
-A casa i piatti cambiano molto in base al tempo che richiedono. Lo shiro è veloce: farina di ceci speziata sciolta in acqua e cotta con cipolla. Gli spezzatini come lo zighinì chiedono una cottura lunga e un berberè già tostato e macinato prima. L'injera è la prova di pazienza: la pasta di teff deve fermentare per giorni prima di essere cotta su una piastra larga, quindi va pianificata giorni prima del pasto.
+A casa i piatti cambiano molto in base al tempo che richiedono. Lo shiro è veloce: farina di ceci speziata sciolta in acqua e cotta con cipolla. Gli spezzatini come lo zighinì chiedono una cottura lunga e un berberè già tostato e macinato prima. L'injera è la prova di pazienza: la pasta di teff deve fermentare per giorni prima di essere cotta su una piastra larga, quindi va pianificata giorni prima del pasto. Dosi, passaggi e un piano in tre giorni per una cena completa sono nelle [ricette eritree ed etiopi da fare a casa](/blog/ricette-tipiche-eritree-etiopi.html).
 
 ## Dove provarla a Milano
 

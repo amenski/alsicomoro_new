@@ -75,7 +75,7 @@ Non sei obbligato a farla per primo. Se te la offrono, la cosa più naturale è 
 
 L'injera è un pane piatto, morbido e pieno di forellini, dal gusto leggermente acidulo. Quel sapore e quei fori vengono dalla fermentazione della pasta, ed è per questo che funziona come posata: i fori trattengono il sugo e la superficie morbida si chiude bene tra le dita.
 
-La versione tradizionale si fa con il teff, un cereale piccolissimo. Da Al Sicomoro l'injera è fatta in casa con tre giorni di fermentazione naturale del teff. Il menu però avverte che si prepara con teff o con altre farine tradizionali. Il teff non contiene glutine, ma se sei celiaco o intollerante chiedi la versione al teff quando ordini e spiega il motivo al personale.
+La versione tradizionale si fa con il teff, un cereale piccolissimo. Da Al Sicomoro l'injera è fatta in casa con tre giorni di fermentazione naturale del teff. Il menu però avverte che si prepara con teff o con altre farine tradizionali. Il teff non contiene glutine, ma se sei celiaco o intollerante chiedi la versione al teff quando ordini e spiega il motivo al personale. Se vuoi provare a farla a casa, la ricetta con i tempi di fermentazione è nelle [ricette eritree ed etiopi](/blog/ricette-tipiche-eritree-etiopi.html).
 
 ## Dopo il pasto: il caffè
 
