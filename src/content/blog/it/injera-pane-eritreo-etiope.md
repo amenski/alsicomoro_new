@@ -11,7 +11,7 @@ draft: false
 ai_assisted: true
 ---
 
-L'injera è il pane della cucina eritrea ed etiope: una specie di grande crêpe spugnosa e acidula, fatta con farina di teff e acqua lasciate fermentare da uno a tre giorni, poi cotta da un lato solo. Il lato di sopra resta pieno di piccoli fori. A tavola fa da piatto, da tovaglia e da posata: si mettono i piatti sopra e se ne strappano pezzi per prendere il cibo con le mani.
+L'injera è il pane della cucina eritrea ed etiope: una specie di grande crêpe spugnosa e acidula, fatta tradizionalmente con farina di teff e acqua lasciate fermentare da uno a tre giorni, poi cotta da un lato solo. Il lato di sopra resta pieno di piccoli fori. A tavola fa da piatto, da tovaglia e da posata: si mettono i piatti sopra e se ne strappano pezzi per prendere il cibo con le mani.
 
 Fin qui è la definizione che trovi ovunque. Sotto ci sono le cose che servono davvero quando la ordini o la assaggi per la prima volta: di cosa è fatta di solito, perché sa di acido, i tre tipi che cambiano con la fermentazione, la questione del glutine e i piatti in cui l'injera è l'ingrediente principale, non il contorno.
 
@@ -27,7 +27,7 @@ Da Al Sicomoro l'injera è fatta in casa, con tre giorni di fermentazione natura
 
 La fermentazione parte da un lievito madre liquido chiamato *ersho*: è il liquido giallastro che si forma in superficie su una pastella di teff già fermentata, e si conserva da un'infornata all'altra. Si aggiunge alla farina impastata con acqua e si lascia lavorare per un tempo che va da 24 a 72 ore, a seconda della temperatura, della quantità di ersho e di quanto acida si vuole l'injera.
 
-Poi una piccola parte della pasta si fa bollire con acqua fino a ottenere una crema densa, l'*absit*, che si rimescola nel resto e lega la pastella. Si allunga con acqua fino a renderla più liquida di quella delle crêpe e si versa a spirale, dall'esterno verso il centro, su una piastra rotonda e larga, il *mitad*, tradizionalmente di terracotta. Si copre con un coperchio e si cuoce senza girarla. Il gas della fermentazione esce durante la cottura e lascia i fori sulla superficie, che tradizionalmente si chiamano "occhi".
+Poi una piccola parte della pasta si fa bollire con acqua fino a ottenere una crema densa, l'*absit*, che si rimescola nel resto e lega la pastella. Si aggiunge acqua fino a ottenere una pastella fluida, che si versa a spirale, dall'esterno verso il centro, su una piastra rotonda e larga, il *mitad*, tradizionalmente di terracotta. Si copre con un coperchio e si cuoce senza girarla. Il gas della fermentazione esce durante la cottura e lascia i fori sulla superficie, che tradizionalmente si chiamano "occhi".
 
 Un'injera tradizionale misura circa 50-60 centimetri di diametro. Per questo al ristorante una sola copre l'intero vassoio.
 
@@ -35,7 +35,7 @@ Un'injera tradizionale misura circa 50-60 centimetri di diametro. Per questo al 
 
 Il primo morso sorprende chi si aspetta un pane neutro. L'injera è acidula, più o meno come un pane a lievito madre spinto, con una nota leggermente terrosa che viene dal teff. La consistenza è morbida, elastica e umida, più vicina a una crêpe spessa o a un crumpet inglese che a una piadina.
 
-L'acidità è voluta. Viene dai lieviti e dai batteri lattici della fermentazione, gli stessi che fanno salire la pasta, e bilancia piatti grassi e speziati come lo zighinì al berberè. Di solito l'injera arriva a temperatura ambiente, non calda.
+L'acidità è voluta. Viene dai lieviti e dai batteri lattici della fermentazione, gli stessi che fanno salire la pasta, e bilancia piatti grassi e speziati come lo zighinì al berberè.
 
 ## Tre tipi, a seconda della fermentazione
 
@@ -46,17 +46,14 @@ Con la stessa farina si ottengono injere diverse solo cambiando il tempo di ferm
 | Breve, 12-24 ore | *aflegna* (amarico), *bekuo* (tigrino) | Più spessa, dolce, rossiccia sotto |
 | Media | injera comune | Sottile, liscia, acidula: la più diffusa |
 | Lunga | *komtata* | Molto acida |
-| Senza absit | - | Morbida e sottile, senza "occhi" |
 
-Al ristorante quasi sempre trovi la seconda. Se l'injera di un posto ti sembra più acida di un'altra, la ragione è quasi certamente qui, non in un errore.
+La seconda è la più diffusa. Se l'injera di un posto ti sembra più acida di un'altra, una fermentazione più lunga è una ragione probabile, non un errore.
 
 ## L'injera è senza glutine?
 
 Il teff è naturalmente senza glutine, quindi un'injera fatta solo di teff non ne contiene. Il problema è il "solo". Come abbiamo visto, molte injere mescolano il teff con frumento o orzo, che il glutine lo hanno. Guardando un'injera non si capisce di cosa è fatta.
 
-Se sei celiaco o intollerante la regola è semplice: chiedi di cosa è fatta prima di ordinare, e spiega il motivo. Da Al Sicomoro il menu dice teff o altre farine tradizionali, quindi chiedi la versione al teff e dillo al personale. Per le altre attenzioni della cucina vale lo stesso, e la guida alla [cucina eritrea ed etiope vegetariana e vegana](/blog/cucina-eritrea-etiope-vegetariana-vegana-milano.html) spiega cosa chiedere anche per i piatti senza carne.
-
-Per chi conta le calorie: secondo il database del Dipartimento dell'Agricoltura statunitense (USDA), 100 grammi di injera di teff contengono circa 88 kcal, 3,5 g di proteine e 2,7 g di fibre. È un pane molto ricco d'acqua, e questo spiega i numeri bassi.
+Se sei celiaco o intollerante la regola è semplice: chiedi di cosa è fatta prima di ordinare, e spiega il motivo. Da Al Sicomoro il menu dice teff o altre farine tradizionali, quindi chiedi la versione al teff e dillo al personale. Chiedere il teff non è una garanzia di pasto senza glutine: se sei celiaco, chiedi anche del rischio di contaminazione con altre farine. Lo stesso vale per le altre esigenze alimentari, e la guida alla [cucina eritrea ed etiope vegetariana e vegana](/blog/cucina-eritrea-etiope-vegetariana-vegana-milano.html) spiega cosa chiedere anche per i piatti senza carne.
 
 ## Come si usa a tavola
 
@@ -83,7 +80,7 @@ Al Sicomoro è un ristorante eritreo ed etiope in Via Panfilo Castaldi 19, a Por
 
 ### L'injera è lievitata?
 
-Sì, ma senza lievito di birra. Fermenta grazie all'ersho, un lievito madre liquido conservato da un'infornata all'altra. In molte ricette di casa fuori dal Corno d'Africa si aggiunge un po' di lievito secco per accorciare i tempi, ma non è il metodo tradizionale.
+Sì, ma tradizionalmente senza lievito di birra. Fermenta grazie all'ersho, un lievito madre liquido conservato da un'infornata all'altra. In molte ricette di casa fuori dal Corno d'Africa si aggiunge un po' di lievito secco per accorciare i tempi, ma non è il metodo tradizionale.
 
 ### Posso comprare l'injera da Al Sicomoro e portarla a casa?
 

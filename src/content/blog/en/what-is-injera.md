@@ -11,7 +11,7 @@ draft: false
 ai_assisted: true
 ---
 
-Injera is the bread of Eritrean and Ethiopian food: a large, spongy, slightly sour flatbread made from teff flour and water, fermented for one to three days and cooked on one side only. The top stays covered in tiny holes. At the table it is the plate, the tablecloth and the cutlery: the dishes go on top, and you tear off pieces to pick up the food by hand.
+Injera is the bread of Eritrean and Ethiopian food: a large, spongy, slightly sour flatbread traditionally made from teff flour and water, fermented for one to three days and cooked on one side only. The top stays covered in tiny holes. At the table it is the plate, the tablecloth and the cutlery: the dishes go on top, and you tear off pieces to pick up the food by hand.
 
 That's the definition you'll find everywhere. Below is what actually helps the first time you order or taste it: what it's usually made of, why it tastes sour, the three types that change with fermentation, the gluten question, and the dishes where injera is the main ingredient rather than the side.
 
@@ -27,7 +27,7 @@ At Al Sicomoro the injera is made in house with three days of natural teff ferme
 
 Fermentation starts from a liquid starter called *ersho*: the yellowish liquid that collects on top of a fermented teff batter, kept from one batch to the next. It goes into the flour-and-water dough, which is left for 24 to 72 hours depending on the temperature, the amount of ersho and how sour the injera should be.
 
-Then a small part of the dough is boiled with water into a thick paste, the *absit*, which is stirred back in to bind the batter. Water thins it to something runnier than crêpe batter, and it is poured in a spiral, from the outside in, onto a wide round griddle called a *mitad*, traditionally made of clay. It is covered with a lid and cooked without flipping. Fermentation gas escapes as it cooks and leaves the holes on top, traditionally called "eyes".
+Then a small part of the dough is boiled with water into a thick paste, the *absit*, which is stirred back in to bind the batter. Water is added to turn it into a thin batter, which is poured in a spiral, from the outside in, onto a wide round griddle called a *mitad*, traditionally made of clay. It is covered with a lid and cooked without flipping. Fermentation gas escapes as it cooks and leaves the holes on top, traditionally called "eyes".
 
 A traditional injera is about 50 to 60 centimetres across. That's why, at the restaurant, one covers the whole tray.
 
@@ -35,7 +35,7 @@ A traditional injera is about 50 to 60 centimetres across. That's why, at the re
 
 The first bite surprises anyone expecting a neutral bread. Injera is sour, roughly like a tangy sourdough, with a slightly earthy note from the teff. The texture is soft, stretchy and moist, closer to a thick crêpe or an English crumpet than to a tortilla.
 
-The sourness is intentional. It comes from the yeasts and lactic acid bacteria of fermentation, the same ones that make the batter rise, and it balances rich, spiced dishes like zighinì in berberè. Injera usually comes to the table at room temperature, not warm.
+The sourness is intentional. It comes from the yeasts and lactic acid bacteria of fermentation, the same ones that make the batter rise, and it balances rich, spiced dishes like zighinì in berberè.
 
 ## Three types, depending on fermentation
 
@@ -46,17 +46,14 @@ The same flour gives different injera just by changing the fermentation time. Yo
 | Short, 12-24 hours | *aflegna* (Amharic), *bekuo* (Tigrinya) | Thicker, sweet, reddish underneath |
 | Medium | everyday injera | Thin, smooth, sour: the most common |
 | Long | *komtata* | Very sour |
-| No absit | - | Soft and thin, with no "eyes" |
 
-Restaurants almost always serve the second. If one place's injera tastes more sour than another's, this is almost certainly why, not a mistake.
+The second is the most popular. If one place's injera tastes more sour than another's, a longer fermentation is a likely reason, not a mistake.
 
 ## Is injera gluten free?
 
 Teff is naturally gluten free, so injera made only from teff has no gluten. The catch is "only". As above, many injeras mix teff with wheat or barley, which do contain gluten, and you can't tell what an injera is made of by looking at it.
 
-If you are coeliac or intolerant, the rule is simple: ask what it's made of before you order, and say why. At Al Sicomoro the menu says teff or other traditional flours, so ask for the teff version and tell the staff. The same goes for other dietary needs, and the guide to [vegan and vegetarian Eritrean and Ethiopian food](/en/blog/vegan-eritrean-ethiopian-food-milan.html) covers what to ask about the meat-free dishes.
-
-For calorie counters: according to the US Department of Agriculture (USDA) database, 100 grams of teff injera has about 88 kcal, 3.5 g of protein and 2.7 g of fibre. It's a bread with a lot of water in it, which explains the low numbers.
+If you are coeliac or intolerant, the rule is simple: ask what it's made of before you order, and say why. At Al Sicomoro the menu says teff or other traditional flours, so ask for the teff version and tell the staff. Asking for teff is not a gluten-free guarantee: if you are coeliac, also ask about cross-contamination with other flours. The same goes for other dietary needs, and the guide to [vegan and vegetarian Eritrean and Ethiopian food](/en/blog/vegan-eritrean-ethiopian-food-milan.html) covers what to ask about the meat-free dishes.
 
 ## How it's used at the table
 
@@ -83,7 +80,7 @@ Al Sicomoro is an Eritrean and Ethiopian restaurant at Via Panfilo Castaldi 19 i
 
 ### Is injera leavened?
 
-Yes, but not with baker's yeast. It ferments thanks to ersho, a liquid starter kept from batch to batch. Many home recipes outside the Horn of Africa add a little dried yeast to speed things up, but that isn't the traditional method.
+Yes, but traditionally not with baker's yeast. It ferments thanks to ersho, a liquid starter kept from batch to batch. Many home recipes outside the Horn of Africa add a little dried yeast to speed things up, but that isn't the traditional method.
 
 ### Can I buy injera at Al Sicomoro to take home?
 
