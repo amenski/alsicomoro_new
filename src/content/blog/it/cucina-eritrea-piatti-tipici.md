@@ -20,7 +20,7 @@ Le differenze tra Eritrea ed Etiopia a tavola sono soprattutto di nomi e di rice
 
 Quasi ogni piatto della lista più sotto è una combinazione di questi quattro ingredienti. Se li riconosci, il menu si legge da solo.
 
-**Injera.** È il pane e il piatto insieme: un disco largo e sottile, pieno di piccoli fori, dal gusto leggermente acidulo. La versione tradizionale si fa con il teff, un cereale minuscolo, e una pasta lasciata fermentare. Da Al Sicomoro la fermentazione naturale del teff dura tre giorni. Il menu avverte però che l'injera si prepara con teff o con altre farine tradizionali: se hai un'intolleranza, chiedi la versione al teff quando ordini.
+**Injera.** È il pane e il piatto insieme: un disco largo e sottile, pieno di piccoli fori, dal gusto leggermente acidulo. La versione tradizionale si fa con il teff, un cereale minuscolo, e una pasta lasciata fermentare. Da Al Sicomoro la fermentazione naturale del teff dura tre giorni. Il menu avverte però che l'injera si prepara con teff o con altre farine tradizionali: se hai un'intolleranza, chiedi la versione al teff quando ordini. Come si fa, che sapore ha e i suoi tipi sono spiegati nella guida a [cos'è l'injera](/blog/injera-pane-eritreo-etiope.html).
 
 **Berberè.** La miscela rossa di peperoncino e spezie tostate che colora gli spezzatini. Ogni cucina ha la sua; quella di Al Sicomoro si prepara in casa con oltre dodici spezie tostate e macinate. Se un piatto è rosso e piccante, quasi sempre è merito del berberè.
 

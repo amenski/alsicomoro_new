@@ -73,7 +73,7 @@ You don't have to start it. If someone offers you one, the natural thing is to a
 
 ## Injera, in short
 
-Injera is a soft flatbread full of tiny holes, with a slightly sour taste. Both the taste and the holes come from fermenting the batter, and that's why it works as cutlery: the holes hold the sauce and the soft surface closes neatly between your fingers.
+Injera is a soft flatbread full of tiny holes, with a slightly sour taste (what it's made of, the types and the gluten question are in the guide to [what injera is](/en/blog/what-is-injera.html)). Both the taste and the holes come from fermenting the batter, and that's why it works as cutlery: the holes hold the sauce and the soft surface closes neatly between your fingers.
 
 The traditional version is made with teff, a very small grain. At Al Sicomoro the injera is made in house with three days of natural teff fermentation. The menu also notes that it is made with teff or other traditional flours. Teff itself has no gluten, but if you are coeliac or intolerant, ask for the teff version when you order and tell the staff why.
 
