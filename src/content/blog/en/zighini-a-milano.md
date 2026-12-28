@@ -22,7 +22,7 @@ What makes a good zighinì
 
 ### The berberè is the whole argument
 
-Berberè is a toasted and ground spice blend, and its depth, not just its heat, is what separates a careful kitchen from a rushed one. A stew that tastes flat usually has a blend that was ground too far in advance or toasted too briefly. Al Sicomoro, in Porta Venezia, makes its berberè in house from over twelve toasted and ground spices.
+Berberè is a toasted and ground spice blend, and its depth, not just its heat, is what separates a careful kitchen from a rushed one. A stew that tastes flat usually has a blend that was ground too far in advance or toasted too briefly. Al Sicomoro, in Porta Venezia, makes its berberè in house from over twelve toasted and ground spices. What typically goes into the blend, and how it differs from mitmita, is in our guide to [berbere spice](/en/blog/berbere-spice.html).
 
 ### The injera underneath matters as much
 

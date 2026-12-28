@@ -22,7 +22,7 @@ Almost every dish in the list further down combines these four things. Once you 
 
 **Injera.** It is bread and plate at once: a wide, thin round full of tiny holes, with a slightly sour taste. The traditional version is made from teff, a tiny grain, in a batter left to ferment. At Al Sicomoro the natural teff fermentation takes three days. The menu also says injera is made with teff or other traditional flours, so if you have an intolerance, ask for the teff version when you order. How it's made, what it tastes like and its types are in the guide to [what injera is](/en/blog/what-is-injera.html).
 
-**Berbere.** The red blend of chilli and toasted spices that colours the stews. Every kitchen has its own; Al Sicomoro makes its berbere in house from more than twelve toasted and ground spices. If a dish is red and hot, berbere is almost always the reason.
+**Berbere.** The red blend of chilli and toasted spices that colours the stews. Every kitchen has its own; Al Sicomoro makes its berbere in house from more than twelve toasted and ground spices. If a dish is red and hot, berbere is almost always the reason. What's in it and how it differs from mitmita is in our guide to [berbere spice](/en/blog/berbere-spice.html).
 
 **Spiced clarified butter.** It dresses the simplest meat dishes, like kitfo and gored gored, and flavours categna, the toasted injera starter.
 

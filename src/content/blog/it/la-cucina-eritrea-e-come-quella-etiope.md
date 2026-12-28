@@ -17,7 +17,7 @@ Sì: a tavola si tratta della stessa grande tradizione culinaria. La cucina erit
 
 La base comune è l'**injera**, un pane piatto grande, rotondo e leggermente spugnoso, preparato con il teff, un cereale ricco di fibre. Come racconta una guida alla cucina casalinga eritrea pubblicata da [The Guardian](https://www.theguardian.com/lifeandstyle/2009/jun/17/hannah-pool-eritrean-food), l'injera è l'alimento base tanto per gli eritrei quanto per gli etiopi. Grazie alla fermentazione naturale ha una nota leggermente acida che bilancia gli spezzatini ricchi e cotti a lungo, funzionando insieme da pane e da piatto.
 
-Il secondo pilastro condiviso è il **berberè**, la miscela rosso intenso di peperoncino e spezie tostate che dà agli stufati profumo e calore. Anche il modo di stare a tavola è identico: le porzioni arrivano al centro su un ampio piatto foderato di injera, ognuno strappa un pezzo di pane e raccoglie i vari assaggi, senza piatti individuali.
+Il secondo pilastro condiviso è il **berberè**, la miscela rosso intenso di peperoncino e spezie tostate che dà agli stufati profumo e calore (cosa contiene e come si usa è spiegato nella guida a [che spezie ci sono nel berberè](/blog/berbere-spezie-come-si-usa.html)). Anche il modo di stare a tavola è identico: le porzioni arrivano al centro su un ampio piatto foderato di injera, ognuno strappa un pezzo di pane e raccoglie i vari assaggi, senza piatti individuali.
 
 ## Perché si parla spesso di differenze: nomi e varianti familiari
 
