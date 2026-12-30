@@ -79,7 +79,7 @@ The traditional version is made with teff, a very small grain. At Al Sicomoro th
 
 ## After the meal: coffee
 
-You can end the meal with the Ethiopian coffee ceremony, on request: beans roasted at the table, incense and three cups. It isn't a quick espresso and makes for a longer evening, so ask for it when you book.
+You can end the meal with the [Ethiopian coffee ceremony](/en/blog/ethiopian-coffee-ceremony.html), on request: beans roasted at the table, incense and three cups. It isn't a quick espresso and makes for a longer evening, so ask for it when you book.
 
 ## Try it in Milan
 

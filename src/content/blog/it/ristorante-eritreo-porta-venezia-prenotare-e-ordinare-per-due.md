@@ -69,7 +69,7 @@ Non c'è consegna a domicilio, non c'è asporto e non si ordina online: il pasto
 
 ## Dopo il pasto
 
-La cerimonia del caffè etiope è disponibile su richiesta: conviene chiederla in prenotazione, non al momento del conto. Su richiesta la sala ospita anche eventi privati.
+La cerimonia del caffè etiope è disponibile su richiesta: conviene chiederla in prenotazione, non al momento del conto. Come funziona, con i tre giri di caffè, è spiegato nella guida alla [cerimonia del caffè etiope](/blog/cerimonia-del-caffe-etiope.html). Su richiesta la sala ospita anche eventi privati.
 
 ## Domande rapide
 

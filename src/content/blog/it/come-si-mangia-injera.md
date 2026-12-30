@@ -79,7 +79,7 @@ La versione tradizionale si fa con il teff, un cereale piccolissimo. Da Al Sicom
 
 ## Dopo il pasto: il caffè
 
-Il pasto si può chiudere con la cerimonia del caffè etiope, su richiesta: chicchi tostati al tavolo, incenso e tre tazze. Non è un espresso al volo: allunga la serata, quindi conviene chiederla quando prenoti.
+Il pasto si può chiudere con la [cerimonia del caffè etiope](/blog/cerimonia-del-caffe-etiope.html), su richiesta: chicchi tostati al tavolo, incenso e tre tazze. Non è un espresso al volo: allunga la serata, quindi conviene chiederla quando prenoti.
 
 ## Provarlo a Milano
 

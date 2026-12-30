@@ -69,7 +69,7 @@ There is no delivery, no takeaway and no online ordering. The meal happens at th
 
 ## After the meal
 
-The Ethiopian coffee ceremony is available on request. Ask when you book, not when the bill arrives. Private events can also be hosted on request.
+The Ethiopian coffee ceremony is available on request. Ask when you book, not when the bill arrives. How it works, round by round, is explained in our guide to the [Ethiopian coffee ceremony](/en/blog/ethiopian-coffee-ceremony.html). Private events can also be hosted on request.
 
 ## Quick questions
 
