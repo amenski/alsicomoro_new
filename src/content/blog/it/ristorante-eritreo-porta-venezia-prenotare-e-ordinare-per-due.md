@@ -41,7 +41,7 @@ Cose da dire subito, perché cambiano il modo in cui si organizza il tavolo:
 
 Si ordina alla carta, piatto per piatto, e i piatti principali arrivano serviti con injera fatta in casa: il pane non si ordina a parte. Tutto va al centro del tavolo e si mangia con le mani, strappando l'injera per raccogliere il boccone: se è la prima volta, ecco [come si mangia l'injera](/blog/come-si-mangia-injera.html) passo per passo.
 
-Per due persone vale una regola pratica, non una regola del ristorante: due piatti principali da dividere e un antipasto per cominciare. Se a metà pasto avete ancora fame, si aggiunge un piatto: partire con meno è più facile che rimandare indietro mezzo tavolo. Sulle porzioni degli antipasti il menu è preciso: la sambusa di carne è da 2 pezzi, quella di verdura è da 1 pezzo, la categna è da 4 pezzi.
+Per due persone vale una regola pratica, non una regola del ristorante: due piatti principali da dividere e un antipasto per cominciare. Se a metà pasto avete ancora fame, si aggiunge un piatto: partire con meno è più facile che rimandare indietro mezzo tavolo. Sulle porzioni degli antipasti il menu è preciso: la sambusa di carne è da 2 pezzi, quella di verdura è da 1 pezzo, la categna è da 4 pezzi. Cosa c'è dentro i sambusa e quanti ordinarne lo spieghiamo nella guida ai [sambusa](/blog/sambusa-cosa-sono.html).
 
 ![Sambusa di carne croccanti servite come antipasto da Al Sicomoro](/images/sambusa-di-carne.jpg)
 
@@ -69,7 +69,7 @@ Non c'è consegna a domicilio, non c'è asporto e non si ordina online: il pasto
 
 ## Dopo il pasto
 
-La cerimonia del caffè etiope è disponibile su richiesta: conviene chiederla in prenotazione, non al momento del conto. Su richiesta la sala ospita anche eventi privati.
+La cerimonia del caffè etiope è disponibile su richiesta: conviene chiederla in prenotazione, non al momento del conto. Come funziona, con i tre giri di caffè, è spiegato nella guida alla [cerimonia del caffè etiope](/blog/cerimonia-del-caffe-etiope.html). Su richiesta la sala ospita anche eventi privati.
 
 ## Domande rapide
 

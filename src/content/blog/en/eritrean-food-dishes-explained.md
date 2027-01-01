@@ -8,6 +8,7 @@ related:
   - "zighini-a-milano"
   - "vegan-eritrean-ethiopian-food-milan"
   - "how-to-eat-injera"
+  - "eritrean-ethiopian-recipes"
 draft: false
 ai_assisted: true
 ---
@@ -44,7 +45,7 @@ This is the part most guides skip: what is inside each name. Descriptions and pr
 | Kitfo | Finely minced beef with clarified butter and mitmita; cooked, raw or rare | €18 |
 | Fir fir | Injera sautéed with tomato, onion and berbere; with eggs or vegetarian | €18 / €15 |
 | Categna | Freshly toasted injera with clarified butter and berbere, or with lentils (4 pieces) | €3 |
-| Meat sambusa | Pastries filled with minced beef or chicken (2 pieces) | €3 |
+| [Meat sambusa](/en/blog/sambusa-vs-samosa.html) | Pastries filled with minced beef or chicken (2 pieces) | €3 |
 | Vegetable sambusa | Pastry with lentils or chard (1 piece) | €1.50 |
 | Full | Fava bean cream with tomato, onion and parsley, from the breakfast section | €6 |
 | Kitcha fit-fit | Broken flatbread with a dressing of your choice (classic, honey, spriss, butter), with yogurt | €10 |
@@ -71,7 +72,7 @@ In practice this means you order for the table, not per person: one meat stew, o
 
 ## Home cooking
 
-At home, dishes vary a lot with the time they take. Shiro is quick: spiced chickpea flour stirred into water and cooked with onion. Stews like zighini need long cooking and berbere that was toasted and ground beforehand. Injera is the real test of patience: the teff batter has to ferment for days before it is cooked on a wide griddle, so it has to be planned well before the meal.
+At home, dishes vary a lot with the time they take. Shiro is quick: spiced chickpea flour stirred into water and cooked with onion. Stews like zighini need long cooking and berbere that was toasted and ground beforehand. Injera is the real test of patience: the teff batter has to ferment for days before it is cooked on a wide griddle, so it has to be planned well before the meal. Amounts, steps and a three-day plan for a full dinner are in our [Eritrean and Ethiopian recipes for home cooking](/en/blog/eritrean-ethiopian-recipes.html).
 
 ## Where to try it in Milan
 
