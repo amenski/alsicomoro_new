@@ -44,7 +44,7 @@ Questa è la parte che di solito manca nelle guide: cosa c'è dentro ogni nome. 
 | Kitfo | Manzo tritato fine con burro chiarificato e mitmita; cotto, crudo o semicrudo | 18 € |
 | Fir fir | Injera saltata in padella con pomodoro, cipolla e berberè; con uova o vegetariano | 18 € / 15 € |
 | Categna | Injera tostata al momento, con burro chiarificato e berberè o con lenticchie (4 pezzi) | 3 € |
-| Sambusa di carne | Fagottini ripieni di manzo o pollo macinato (2 pezzi) | 3 € |
+| [Sambusa di carne](/blog/sambusa-cosa-sono.html) | Fagottini ripieni di manzo o pollo macinato (2 pezzi) | 3 € |
 | Sambusa di verdura | Fagottino con lenticchie o coste (1 pezzo) | 1,50 € |
 | Full | Crema di fave con pomodoro, cipolla e prezzemolo, dalla sezione colazione | 6 € |
 | Kitcha fit-fit | Piadina spezzettata e condita (classica, miele, spriss, burro), con yogurt | 10 € |

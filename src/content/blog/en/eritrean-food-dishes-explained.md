@@ -44,7 +44,7 @@ This is the part most guides skip: what is inside each name. Descriptions and pr
 | Kitfo | Finely minced beef with clarified butter and mitmita; cooked, raw or rare | €18 |
 | Fir fir | Injera sautéed with tomato, onion and berbere; with eggs or vegetarian | €18 / €15 |
 | Categna | Freshly toasted injera with clarified butter and berbere, or with lentils (4 pieces) | €3 |
-| Meat sambusa | Pastries filled with minced beef or chicken (2 pieces) | €3 |
+| [Meat sambusa](/en/blog/sambusa-vs-samosa.html) | Pastries filled with minced beef or chicken (2 pieces) | €3 |
 | Vegetable sambusa | Pastry with lentils or chard (1 piece) | €1.50 |
 | Full | Fava bean cream with tomato, onion and parsley, from the breakfast section | €6 |
 | Kitcha fit-fit | Broken flatbread with a dressing of your choice (classic, honey, spriss, butter), with yogurt | €10 |
